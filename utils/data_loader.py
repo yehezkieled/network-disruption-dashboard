@@ -264,8 +264,8 @@ def load_baseline_results():
         results[network_name] = {'Betweenness': {}}
 
         # Load betweenness results for rho
-        rho_file = baseline_dir / "rho" / f"df_Block_{network_name}_Unweighted_rho.csv"
-        dist_file = baseline_dir / "spatial_distance" / f"df_Block_{network_name}_Unweighted_spatial_distance.csv"
+        rho_file = baseline_dir / "rho" / f"df_Sequential_{network_name}_Unweighted_rho.csv"
+        dist_file = baseline_dir / "spatial_distance" / f"df_Sequential_{network_name}_Unweighted_spatial_distance.csv"
 
         if rho_file.exists() and dist_file.exists():
             df_rho = pd.read_csv(rho_file)
